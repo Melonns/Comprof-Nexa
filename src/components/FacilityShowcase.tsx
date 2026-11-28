@@ -8,7 +8,7 @@ const FACILITIES = [
     id: "washer",
     title: "Washer Machine",
     tag: "Heavy-Duty Washing",
-    image: "/images/real-washer.jpg",
+    image: "/images/washer-machine.jpg",
     alt: "Fasilitas mesin cuci industri stainless-steel Nexa Clean",
     points: [
       "Mesin cuci kapasitas besar untuk volume linen hotel tinggi.",
@@ -20,7 +20,7 @@ const FACILITIES = [
     id: "dryer",
     title: "Dryer Machine",
     tag: "Controlled Temperature",
-    image: "/images/real-dryer.jpg",
+    image: "/images/dryer-machine.jpg",
     alt: "Area pengeringan dan mesin industri higienis Nexa Clean",
     points: [
       "Pengeringan suhu terukur untuk hasil 100% bebas kelembapan.",
