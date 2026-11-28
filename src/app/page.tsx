@@ -189,18 +189,18 @@ export default function Home() {
               {PARTNERS.map((partner) => (
                 <div
                   key={partner.name}
-                  className="group overflow-hidden rounded-sm border border-[#E5E1D8] bg-[#F8F7F4]"
+                  className="flex flex-col justify-between rounded-sm border border-[#E5E1D8] bg-[#F8F7F4] p-6 transition hover:border-[#0B1F3F]/40"
                 >
-                  <div className="relative aspect-[16/9] w-full overflow-hidden border-b border-[#E5E1D8] bg-white">
+                  <div className="flex h-28 items-center justify-center rounded-sm border border-[#E5E1D8] bg-white px-6 py-4">
                     <Image
                       src={partner.image}
                       alt={`${partner.name} — Mitra Nexa Clean`}
-                      fill
-                      sizes="(max-width: 768px) 100vw, 33vw"
-                      className="object-contain p-6 transition-transform duration-500 group-hover:scale-105"
+                      width={180}
+                      height={80}
+                      className="max-h-20 w-auto object-contain"
                     />
                   </div>
-                  <div className="p-5">
+                  <div className="mt-5">
                     <h3 className="font-serif text-xl font-bold text-[#0B1F3F]">
                       {partner.name}
                     </h3>
