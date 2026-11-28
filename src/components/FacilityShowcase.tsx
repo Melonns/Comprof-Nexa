@@ -106,7 +106,8 @@ export default function FacilityShowcase() {
             alt={active.alt}
             fill
             sizes="(max-width: 1024px) 100vw, 60vw"
-            className="object-cover"
+            className="select-none object-cover"
+            draggable={false}
           />
         </div>
 

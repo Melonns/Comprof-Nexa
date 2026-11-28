@@ -101,7 +101,7 @@ export default function Home() {
         {/* Full-Bleed Editorial Hero */}
         <section className="relative flex min-h-[100svh] flex-col justify-between overflow-hidden bg-[#0B1F3F] pt-24 text-white">
           <Image
-            src="/images/workshop-clean.jpg"
+            src="/images/workshop-hero.jpg"
             alt="Fasilitas workshop commercial laundry Nexa Clean"
             fill
             priority
@@ -113,16 +113,15 @@ export default function Home() {
           <div className="relative mx-auto flex w-full max-w-7xl flex-1 flex-col justify-center px-5 py-16 sm:px-8">
             <div className="max-w-2xl">
               <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#00A8E8]">
-                NEXA CLEAN • Professional Commercial Laundry
+                Di Balik Linen Bersih Hotel-Hotel Besar di Gresik
               </p>
               <h1 className="mt-4 font-serif text-[2.25rem] font-extrabold leading-[1.1] tracking-tight text-white sm:mt-5 sm:text-6xl lg:text-[4.25rem] lg:leading-[1.06]">
-                Standar Kebersihan di Atas Ekspektasi.
+                Rahasia Linen Hotel Berbintang yang Selalu Higienis &amp; Tepat Waktu.
               </h1>
               <p className="mt-5 max-w-xl text-base leading-relaxed text-slate-200 sm:mt-6 sm:text-xl">
-                Clean Beyond Standards. Mitra commercial laundry terpercaya
-                untuk industri perhotelan, kesehatan, dan kuliner di Gresik &amp;
-                Jawa Timur—menggabungkan mesin industri, SOP higienis, dan
-                ketepatan waktu.
+                Pernah penasaran siapa yang menangani operasional linen Hotel
+                Santika Gresik, KHAS Hotel Gresik, hingga Grab Hotel Gresik
+                setiap hari? Lihat standar kerja NEXA CLEAN.
               </p>
 
               <div className="mt-8 flex flex-col gap-3 sm:mt-9 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
@@ -155,12 +154,13 @@ export default function Home() {
                   Mitra Perhotelan
                 </p>
                 <h2 className="mt-2 font-serif text-3xl font-bold tracking-tight text-[#0B1F3F] sm:text-4xl lg:text-5xl">
-                  Dipercaya Operasional Housekeeping Hotel
+                  Dipakai Hotel-Hotel Besar di Gresik
                 </h2>
               </div>
               <p className="max-w-md text-base text-slate-600">
-                Mendukung kebutuhan linen kamar, F&amp;B, hingga guest laundry
-                dengan standar kebersihan dan ketepatan waktu yang konsisten.
+                Bukan sekadar janji—tim housekeeping hotel berbintang di Gresik
+                mengandalkan Nexa Clean setiap hari untuk menjaga kualitas linen
+                tamu mereka.
               </p>
             </div>
 
@@ -201,23 +201,21 @@ export default function Home() {
                 Tentang Nexa Clean
               </p>
               <h2 className="mt-3 font-serif text-4xl font-bold tracking-tight text-[#0B1F3F] sm:text-5xl">
-                Standar Higienis untuk Kenyamanan Tamu Anda.
+                Kualitas Linen Menentukan Kesan Pertama Tamu.
               </h2>
               <p className="mt-6 text-base leading-relaxed text-slate-600 sm:text-[17px]">
-                Dalam industri perhotelan, kualitas linen dan handuk adalah
-                detail pertama yang dirasakan tamu saat memasuki kamar.{" "}
                 <strong className="font-semibold text-[#0B1F3F]">
                   NEXA CLEAN
                 </strong>{" "}
-                hadir sebagai mitra commercial laundry khusus B2B yang menjaga
-                kebersihan, kelembutan serat kain, dan ketepatan waktu
-                pengiriman agar tim housekeeping Anda dapat bekerja tanpa
-                hambatan.
+                menangani kebutuhan laundry komersial khusus B2B untuk hotel,
+                restoran, dan fasilitas kesehatan. Kami menjaga kebersihan,
+                kelembutan serat kain, dan ketepatan jadwal pengiriman agar tim
+                housekeeping Anda bekerja tanpa hambatan.
               </p>
               <p className="mt-4 text-base leading-relaxed text-slate-600">
-                Berbasis di Gresik, Jawa Timur, kami mengoperasikan fasilitas
-                terpisah untuk <em>dirty linen</em> dan <em>clean linen</em>{" "}
-                dengan mesin industri berkapasitas besar serta sistem kontrol
+                Workshop kami di Kebomas, Gresik memisahkan area{" "}
+                <em>dirty linen</em> dan <em>clean linen</em> secara ketat,
+                didukung mesin industri berkapasitas besar serta pemeriksaan
                 kualitas berlapis.
               </p>
 
@@ -272,7 +270,8 @@ export default function Home() {
                   alt="Mesin cuci komersial industri Nexa Clean"
                   fill
                   sizes="(max-width: 1024px) 100vw, 40vw"
-                  className="object-cover"
+                  className="select-none object-cover"
+                  draggable={false}
                 />
               </div>
             </div>
@@ -478,11 +477,12 @@ export default function Home() {
                 Hubungi Kami
               </p>
               <h2 className="mt-3 font-serif text-4xl font-bold tracking-tight text-[#0B1F3F]">
-                Siap Menjadi Mitra Laundry Hotel & Bisnis Anda
+                Diskusikan Kebutuhan Kontrak Laundry Hotel Anda
               </h2>
               <p className="mt-4 text-base leading-relaxed text-slate-600">
-                Diskusikan kebutuhan volume linen, jadwal pick-up & delivery,
-                serta penawaran kerja sama B2B bersama tim Nexa Clean.
+                Butuh jadwal pick-up rutin atau ingin menyamakan standar
+                pencucian linen dengan hotel-hotel besar di Gresik? Hubungi tim
+                Nexa Clean langsung via WhatsApp.
               </p>
 
               <div className="mt-8 space-y-4 border-t border-[#E5E1D8] pt-6 text-sm text-slate-700">
@@ -566,6 +566,7 @@ export default function Home() {
           <div className="mt-6 flex flex-col items-start justify-between gap-2 text-xs text-slate-400 sm:flex-row sm:items-center">
             <p>
               © 2026 Nexa Clean — Professional Commercial Laundry Solutions.
+              Seluruh foto fasilitas &amp; materi dilindungi hak cipta.
             </p>
             <p>Kebomas, Gresik, Jawa Timur</p>
           </div>

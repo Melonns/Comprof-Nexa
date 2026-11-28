@@ -9,8 +9,8 @@ const SERVICE_CATEGORIES = [
     id: "room-linen",
     label: "Linen Kamar Hotel",
     title: "Linen Kamar & Handuk Standar Hospitality",
-    desc: "Penanganan volume tinggi untuk linen kamar tidur dan kamar mandi hotel dengan fokus pada kebersihan higienis, kelembutan serat kain, dan pelipatan presisi.",
-    image: "/images/workshop-clean.jpg",
+    desc: "Kami mencuci linen kamar tidur dan handuk hotel dalam volume besar agar tetap bersih higienis, lembut di kulit, dan terlipat rapi sesuai standar housekeeping.",
+    image: "/images/workshop-hero.jpg",
     alt: "Fasilitas workshop laundry komersial Nexa Clean",
     items: [
       "Bed Sheet, Duvet Cover & Pillowcase",
@@ -37,7 +37,7 @@ const SERVICE_CATEGORIES = [
     id: "guest-uniform",
     label: "Guest & Seragam Staf",
     title: "Guest Laundry & Seragam Operasional Hotel",
-    desc: "Perawatan pakaian tamu dan seragam staf menggunakan pressing machine uap bertekanan yang aman dari risiko kain terbakar atau mengilap, siap dikemas eksklusif.",
+    desc: "Pakaian tamu dan seragam staf disetrika memakai pressing machine uap bertekanan yang aman dari risiko kain terbakar atau mengilap, lalu dikemas eksklusif.",
     image: "/images/pressing-machine.jpg",
     alt: "Fasilitas pressing uap Nexa Clean untuk seragam dan guest laundry",
     items: [
@@ -86,7 +86,8 @@ export default function ServiceShowcase() {
               alt={active.alt}
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
-              className="object-cover"
+              className="select-none object-cover"
+              draggable={false}
             />
           </div>
         </div>
