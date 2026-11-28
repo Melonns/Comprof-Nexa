@@ -112,7 +112,7 @@ export default function Home() {
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#0B1F3F] via-[#0B1F3F]/85 to-[#0B1F3F]/45" />
 
-          <div className="relative mx-auto flex w-full max-w-6xl flex-1 flex-col justify-center px-5 py-16 sm:px-8">
+          <div className="relative mx-auto flex w-full max-w-7xl flex-1 flex-col justify-center px-5 py-16 sm:px-8">
             <div className="max-w-2xl">
               <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#00A8E8]">
                 NEXA CLEAN • Professional Commercial Laundry
@@ -149,7 +149,7 @@ export default function Home() {
 
           {/* Partner Hotels Architectural Strip */}
           <div className="relative border-t border-white/15 bg-[#0B1F3F]/80 backdrop-blur-xs">
-            <div className="mx-auto flex max-w-6xl flex-col gap-4 px-5 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-8">
+            <div className="mx-auto flex max-w-7xl flex-col gap-4 px-5 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-8">
               <span className="text-xs font-semibold uppercase tracking-widest text-slate-300">
                 Dipercaya oleh Mitra Perhotelan
               </span>
@@ -170,7 +170,7 @@ export default function Home() {
 
         {/* Mitra Perhotelan — Visual Gallery */}
         <section className="border-b border-[#E5E1D8] bg-white py-16 sm:py-20">
-          <div className="mx-auto max-w-6xl px-5 sm:px-8">
+          <div className="mx-auto max-w-7xl px-5 sm:px-8">
             <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
               <div>
                 <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[#0099D6]">
@@ -217,7 +217,7 @@ export default function Home() {
 
         {/* Tentang Kami — Modern B2B Positioning */}
         <section id="tentang" className="bg-[#F8F7F4] py-20 sm:py-28">
-          <div className="mx-auto grid max-w-6xl gap-14 px-5 sm:px-8 lg:grid-cols-12 lg:items-center">
+          <div className="mx-auto grid max-w-7xl gap-14 px-5 sm:px-8 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-7">
               <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[#0099D6]">
                 Tentang Nexa Clean
@@ -306,7 +306,7 @@ export default function Home() {
           id="layanan"
           className="border-t border-[#E5E1D8] bg-white py-20 sm:py-28"
         >
-          <Reveal className="mx-auto max-w-6xl px-5 sm:px-8">
+          <Reveal className="mx-auto max-w-7xl px-5 sm:px-8">
             <div className="max-w-2xl">
               <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[#0099D6]">
                 Layanan Kami
@@ -331,7 +331,7 @@ export default function Home() {
           id="keunggulan"
           className="border-y border-[#E5E1D8] bg-white py-20 sm:py-28"
         >
-          <div className="mx-auto grid max-w-6xl gap-12 px-5 sm:px-8 lg:grid-cols-12">
+          <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-12">
             <div className="lg:col-span-4 lg:sticky lg:top-28 lg:self-start">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0099D6]">
                 Keunggulan Kami
@@ -371,7 +371,7 @@ export default function Home() {
 
         {/* 9-Step Process — Interactive */}
         <section id="proses" className="bg-[#F8F7F4] py-20 sm:py-28">
-          <Reveal className="mx-auto max-w-6xl px-5 sm:px-8">
+          <Reveal className="mx-auto max-w-7xl px-5 sm:px-8">
             <div className="max-w-2xl">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0099D6]">
                 9-Step Process • 1–9
@@ -393,7 +393,7 @@ export default function Home() {
 
         {/* Fasilitas & Workshop — Dark Navy Interactive Showcase */}
         <section id="fasilitas" className="bg-[#0B1F3F] py-20 text-white sm:py-28">
-          <div className="mx-auto max-w-6xl px-5 sm:px-8">
+          <div className="mx-auto max-w-7xl px-5 sm:px-8">
             <div className="grid gap-8 border-b border-white/15 pb-12 lg:grid-cols-12 lg:items-end">
               <div className="lg:col-span-7">
                 <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#00A8E8]">
@@ -418,7 +418,7 @@ export default function Home() {
 
         {/* Standar Kualitas, Higienitas & QC */}
         <section id="standar" className="bg-white py-20 sm:py-28">
-          <div className="mx-auto max-w-6xl px-5 sm:px-8">
+          <div className="mx-auto max-w-7xl px-5 sm:px-8">
             <div className="max-w-2xl">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0099D6]">
                 Quality & Hygiene Standards
@@ -494,7 +494,7 @@ export default function Home() {
           id="kontak"
           className="border-t border-[#E5E1D8] bg-[#F8F7F4] py-20 sm:py-28"
         >
-          <div className="mx-auto grid max-w-6xl gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:items-start">
+          <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:items-start">
             <div className="lg:col-span-6">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0099D6]">
                 Hubungi Kami
@@ -548,7 +548,7 @@ export default function Home() {
 
       {/* Architectural Footer */}
       <footer className="bg-[#0B1F3F] py-12 text-white">
-        <div className="mx-auto max-w-6xl px-5 sm:px-8">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="flex flex-col justify-between gap-6 border-b border-white/15 pb-8 sm:flex-row sm:items-end">
             <div>
               <span className="font-serif text-3xl font-bold tracking-wide">

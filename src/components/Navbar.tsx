@@ -40,7 +40,7 @@ export default function Navbar() {
           : "bg-transparent text-white"
       }`}
     >
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 sm:px-8">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8">
         <a href="#" className="flex items-center gap-3">
           <span
             className={`flex h-9 w-9 items-center justify-center rounded-sm border text-xs font-bold tracking-widest transition-colors ${
