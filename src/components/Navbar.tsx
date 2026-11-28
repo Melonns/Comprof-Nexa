@@ -44,11 +44,11 @@ export default function Navbar() {
       <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8">
         <a href="#" className="flex items-center gap-3">
           <Image
-            src="/images/nexa-clean-logo.jpg"
+            src="/images/nexa-clean-logo.png"
             alt="Logo NEXA CLEAN"
             width={64}
             height={64}
-            className="h-14 w-14 rounded-sm bg-white object-contain p-1 sm:h-16 sm:w-16"
+            className="h-12 w-auto object-contain sm:h-14"
           />
           <div>
             <span className="block font-serif text-xl font-extrabold tracking-tight leading-none sm:text-2xl">

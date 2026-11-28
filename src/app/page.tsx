@@ -550,11 +550,11 @@ export default function Home() {
           <div className="flex flex-col justify-between gap-6 border-b border-white/15 pb-8 sm:flex-row sm:items-end">
             <div className="flex items-center gap-3.5">
               <Image
-                src="/images/nexa-clean-logo.jpg"
+                src="/images/nexa-clean-logo.png"
                 alt="Logo NEXA CLEAN"
                 width={64}
                 height={64}
-                className="h-16 w-16 rounded-sm bg-white object-contain p-1"
+                className="h-14 w-auto object-contain"
               />
               <div>
                 <span className="font-serif text-3xl font-bold tracking-wide">
