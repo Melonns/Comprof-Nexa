@@ -289,7 +289,7 @@ export default function Home() {
             <div className="lg:col-span-5">
               <div className="relative aspect-[4/5] w-full overflow-hidden rounded-sm border border-[#E5E1D8] bg-white">
                 <Image
-                  src="/images/real-washer.jpg"
+                  src="/images/real-washer-portrait.jpg"
                   alt="Mesin cuci komersial industri Nexa Clean"
                   fill
                   sizes="(max-width: 1024px) 100vw, 40vw"
