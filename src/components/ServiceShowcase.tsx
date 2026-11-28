@@ -10,8 +10,8 @@ const SERVICE_CATEGORIES = [
     label: "Linen Kamar Hotel",
     title: "Linen Kamar & Handuk Standar Hospitality",
     desc: "Penanganan volume tinggi untuk linen kamar tidur dan kamar mandi hotel dengan fokus pada kebersihan higienis, kelembutan serat kain, dan pelipatan presisi.",
-    image: "/images/towel-detail.png",
-    alt: "Handuk dan linen kamar hotel putih bersih hasil proses Nexa Clean",
+    image: "/images/real-workshop.jpg",
+    alt: "Fasilitas workshop laundry komersial Nexa Clean",
     items: [
       "Bed Sheet, Duvet Cover & Pillowcase",
       "Bath Towel, Hand Towel & Face Towel",
@@ -24,7 +24,7 @@ const SERVICE_CATEGORIES = [
     label: "F&B & Restoran",
     title: "Tablecloth, Napkin & Banquet Linen",
     desc: "Pencucian khusus noda makanan, minyak, dan minuman menggunakan dosis chemical otomatis serta penyetrikaan flatwork roller berkecepatan tinggi agar kain rata tanpa kerutan.",
-    image: "/images/pressing-finishing.png",
+    image: "/images/real-roller.jpg",
     alt: "Proses penyetrikaan roller machine untuk tablecloth dan linen restoran",
     items: [
       "Tablecloth & Table Runner",
@@ -38,8 +38,8 @@ const SERVICE_CATEGORIES = [
     label: "Guest & Seragam Staf",
     title: "Guest Laundry & Seragam Operasional Hotel",
     desc: "Perawatan pakaian tamu dan seragam staf menggunakan pressing machine uap bertekanan yang aman dari risiko kain terbakar atau mengilap, siap dikemas eksklusif.",
-    image: "/images/workshop-washer.png",
-    alt: "Fasilitas mesin cuci komersial Nexa Clean untuk seragam dan guest laundry",
+    image: "/images/real-pressing.jpg",
+    alt: "Fasilitas pressing uap Nexa Clean untuk seragam dan guest laundry",
     items: [
       "Seragam Housekeeping & Front Office",
       "Seragam Kitchen & F&B Service",

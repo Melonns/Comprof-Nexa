@@ -20,17 +20,17 @@ const PARTNERS = [
   {
     name: "Hotel Santika Gresik",
     location: "Gresik, Jawa Timur",
-    image: "/images/partner-santika.png",
+    image: "/images/logo-santika.jpg",
   },
   {
     name: "KHAS Hotel Gresik",
     location: "Gresik, Jawa Timur",
-    image: "/images/partner-khas.png",
+    image: "/images/logo-khas.png",
   },
   {
     name: "Grab Hotel Gresik",
     location: "Gresik, Jawa Timur",
-    image: "/images/partner-grab.png",
+    image: "/images/logo-grab.jpg",
   },
 ];
 
@@ -102,12 +102,12 @@ export default function Home() {
         {/* Full-Bleed Editorial Hero */}
         <section className="relative flex min-h-[88vh] flex-col justify-between overflow-hidden bg-[#0B1F3F] pt-24 text-white">
           <Image
-            src="/images/hero-linen.png"
-            alt="Linen hotel putih bersih dan handuk mewah hasil proses Nexa Clean"
+            src="/images/real-workshop.jpg"
+            alt="Fasilitas workshop commercial laundry Nexa Clean"
             fill
             priority
             sizes="100vw"
-            className="object-cover object-center opacity-40"
+            className="object-cover object-center opacity-35"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#0B1F3F] via-[#0B1F3F]/85 to-[#0B1F3F]/45" />
 
@@ -191,13 +191,13 @@ export default function Home() {
                   key={partner.name}
                   className="group overflow-hidden rounded-sm border border-[#E5E1D8] bg-[#F8F7F4]"
                 >
-                  <div className="relative aspect-[3/2] w-full overflow-hidden bg-slate-200">
+                  <div className="relative aspect-[16/9] w-full overflow-hidden border-b border-[#E5E1D8] bg-white">
                     <Image
                       src={partner.image}
                       alt={`${partner.name} — Mitra Nexa Clean`}
                       fill
                       sizes="(max-width: 768px) 100vw, 33vw"
-                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                      className="object-contain p-6 transition-transform duration-500 group-hover:scale-105"
                     />
                   </div>
                   <div className="p-5">
@@ -289,8 +289,8 @@ export default function Home() {
             <div className="lg:col-span-5">
               <div className="relative aspect-[4/5] w-full overflow-hidden rounded-sm border border-[#E5E1D8] bg-white">
                 <Image
-                  src="/images/towel-detail.png"
-                  alt="Tumpukan handuk hotel putih lembut hasil proses Nexa Clean"
+                  src="/images/real-washer.jpg"
+                  alt="Mesin cuci komersial industri Nexa Clean"
                   fill
                   sizes="(max-width: 1024px) 100vw, 40vw"
                   className="object-cover"

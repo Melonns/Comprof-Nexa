@@ -8,7 +8,7 @@ const FACILITIES = [
     id: "washer",
     title: "Washer Machine",
     tag: "Heavy-Duty Washing",
-    image: "/images/workshop-washer.png",
+    image: "/images/real-washer.jpg",
     alt: "Fasilitas mesin cuci industri stainless-steel Nexa Clean",
     points: [
       "Mesin cuci kapasitas besar untuk volume linen hotel tinggi.",
@@ -20,7 +20,7 @@ const FACILITIES = [
     id: "dryer",
     title: "Dryer Machine",
     tag: "Controlled Temperature",
-    image: "/images/workshop-washer.png",
+    image: "/images/real-dryer.jpg",
     alt: "Area pengeringan dan mesin industri higienis Nexa Clean",
     points: [
       "Pengeringan suhu terukur untuk hasil 100% bebas kelembapan.",
@@ -32,7 +32,7 @@ const FACILITIES = [
     id: "pressing",
     title: "Pressing Machine",
     tag: "Guest & Uniform Care",
-    image: "/images/pressing-finishing.png",
+    image: "/images/real-pressing.jpg",
     alt: "Proses finishing dan pressing uap presisi Nexa Clean",
     points: [
       "Sistem uap bertekanan yang aman dari risiko kain terbakar atau mengilap.",
@@ -44,7 +44,7 @@ const FACILITIES = [
     id: "roller",
     title: "Roller Machine",
     tag: "Flatwork Ironer",
-    image: "/images/pressing-finishing.png",
+    image: "/images/real-roller.jpg",
     alt: "Mesin roller flatwork ironer untuk linen hotel berukuran besar",
     points: [
       "Penyetrikaan berkecepatan tinggi khusus linen berukuran besar.",
@@ -56,8 +56,8 @@ const FACILITIES = [
     id: "transport",
     title: "Armada Blind Van",
     tag: "Hygienic Logistics",
-    image: "/images/workshop-washer.png",
-    alt: "Operasional logistik bersih dan pemisahan linen Nexa Clean",
+    image: "/images/real-workshop.jpg",
+    alt: "Operasional logistik bersih dan workshop Nexa Clean",
     points: [
       "Pemisahan ketat dirty dan clean linen mencegah kontaminasi silang.",
       "Armada blind van tertutup melindungi linen dari debu dan hujan.",
