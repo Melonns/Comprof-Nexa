@@ -24,7 +24,7 @@ const SERVICE_CATEGORIES = [
     label: "F&B & Restoran",
     title: "Tablecloth, Napkin & Banquet Linen",
     desc: "Pencucian khusus noda makanan, minyak, dan minuman menggunakan dosis chemical otomatis serta penyetrikaan flatwork roller berkecepatan tinggi agar kain rata tanpa kerutan.",
-    image: "/images/real-roller.jpg",
+    image: "/images/roller-machine.jpg",
     alt: "Proses penyetrikaan roller machine untuk tablecloth dan linen restoran",
     items: [
       "Tablecloth & Table Runner",
@@ -38,7 +38,7 @@ const SERVICE_CATEGORIES = [
     label: "Guest & Seragam Staf",
     title: "Guest Laundry & Seragam Operasional Hotel",
     desc: "Perawatan pakaian tamu dan seragam staf menggunakan pressing machine uap bertekanan yang aman dari risiko kain terbakar atau mengilap, siap dikemas eksklusif.",
-    image: "/images/real-pressing.jpg",
+    image: "/images/pressing-machine.jpg",
     alt: "Fasilitas pressing uap Nexa Clean untuk seragam dan guest laundry",
     items: [
       "Seragam Housekeeping & Front Office",

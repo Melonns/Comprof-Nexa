@@ -32,7 +32,7 @@ const FACILITIES = [
     id: "pressing",
     title: "Pressing Machine",
     tag: "Guest & Uniform Care",
-    image: "/images/real-pressing.jpg",
+    image: "/images/pressing-machine.jpg",
     alt: "Proses finishing dan pressing uap presisi Nexa Clean",
     points: [
       "Sistem uap bertekanan yang aman dari risiko kain terbakar atau mengilap.",
@@ -44,7 +44,7 @@ const FACILITIES = [
     id: "roller",
     title: "Roller Machine",
     tag: "Flatwork Ironer",
-    image: "/images/real-roller.jpg",
+    image: "/images/roller-machine.jpg",
     alt: "Mesin roller flatwork ironer untuk linen hotel berukuran besar",
     points: [
       "Penyetrikaan berkecepatan tinggi khusus linen berukuran besar.",
