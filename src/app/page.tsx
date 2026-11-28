@@ -552,9 +552,9 @@ export default function Home() {
               <Image
                 src="/images/nexa-clean-logo.jpg"
                 alt="Logo NEXA CLEAN"
-                width={44}
-                height={44}
-                className="h-11 w-11 rounded-sm bg-white object-contain p-0.5"
+                width={64}
+                height={64}
+                className="h-16 w-16 rounded-sm bg-white object-contain p-1"
               />
               <div>
                 <span className="font-serif text-3xl font-bold tracking-wide">

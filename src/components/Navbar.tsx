@@ -46,9 +46,9 @@ export default function Navbar() {
           <Image
             src="/images/nexa-clean-logo.jpg"
             alt="Logo NEXA CLEAN"
-            width={40}
-            height={40}
-            className="h-10 w-10 rounded-sm bg-white object-contain p-0.5"
+            width={64}
+            height={64}
+            className="h-14 w-14 rounded-sm bg-white object-contain p-1 sm:h-16 sm:w-16"
           />
           <div>
             <span className="block font-serif text-xl font-extrabold tracking-tight leading-none sm:text-2xl">
