@@ -14,8 +14,7 @@ import ConsultationForm from "@/components/ConsultationForm";
 import ServiceShowcase from "@/components/ServiceShowcase";
 import Reveal from "@/components/Reveal";
 
-const WHATSAPP_URL =
-  "https://wa.me/6281335279080?text=Halo%20Nexa%20Clean%2C%20saya%20ingin%20konsultasi%20layanan%20commercial%20laundry%20untuk%20hotel%2Fbisnis%20kami.";
+const WHATSAPP_URL = "/api/whatsapp";
 
 const PARTNERS = [
   {

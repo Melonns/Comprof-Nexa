@@ -36,7 +36,7 @@ export default function ConsultationForm() {
       .filter(Boolean)
       .join("\n");
 
-    const url = `https://wa.me/6281335279080?text=${encodeURIComponent(text)}`;
+    const url = `/api/whatsapp?text=${encodeURIComponent(text)}`;
     window.open(url, "_blank", "noopener,noreferrer");
     setSubmitted(true);
   };
