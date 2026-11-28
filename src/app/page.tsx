@@ -11,6 +11,8 @@ import Navbar from "@/components/Navbar";
 import ProcessTimeline from "@/components/ProcessTimeline";
 import FacilityShowcase from "@/components/FacilityShowcase";
 import ConsultationForm from "@/components/ConsultationForm";
+import ServiceShowcase from "@/components/ServiceShowcase";
+import Reveal from "@/components/Reveal";
 
 const WHATSAPP_URL =
   "https://wa.me/6281335279080?text=Halo%20Nexa%20Clean%2C%20saya%20ingin%20konsultasi%20layanan%20commercial%20laundry%20untuk%20hotel%2Fbisnis%20kami.";
@@ -299,6 +301,31 @@ export default function Home() {
           </div>
         </section>
 
+        {/* Layanan Kami — Interactive B2B Category Showcase */}
+        <section
+          id="layanan"
+          className="border-t border-[#E5E1D8] bg-white py-20 sm:py-28"
+        >
+          <Reveal className="mx-auto max-w-6xl px-5 sm:px-8">
+            <div className="max-w-2xl">
+              <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[#0099D6]">
+                Layanan Kami
+              </p>
+              <h2 className="mt-3 font-serif text-4xl font-bold tracking-tight text-[#0B1F3F] sm:text-5xl">
+                Solusi Laundry Komersial per Kategori
+              </h2>
+              <p className="mt-3 text-base text-slate-600">
+                Setiap jenis tekstil hotel ditangani dengan mesin, suhu, dan
+                prosedur finishing yang sesuai.
+              </p>
+            </div>
+
+            <div className="mt-10">
+              <ServiceShowcase />
+            </div>
+          </Reveal>
+        </section>
+
         {/* Keunggulan Kami — Sticky Editorial List */}
         <section
           id="keunggulan"
@@ -344,7 +371,7 @@ export default function Home() {
 
         {/* 9-Step Process — Interactive */}
         <section id="proses" className="bg-[#F8F7F4] py-20 sm:py-28">
-          <div className="mx-auto max-w-6xl px-5 sm:px-8">
+          <Reveal className="mx-auto max-w-6xl px-5 sm:px-8">
             <div className="max-w-2xl">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0099D6]">
                 9-Step Process • 1–9
@@ -361,7 +388,7 @@ export default function Home() {
             <div className="mt-12">
               <ProcessTimeline />
             </div>
-          </div>
+          </Reveal>
         </section>
 
         {/* Fasilitas & Workshop — Dark Navy Interactive Showcase */}

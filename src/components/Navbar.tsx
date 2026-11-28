@@ -5,6 +5,7 @@ import { Menu, X } from "lucide-react";
 
 const NAV_LINKS = [
   { href: "#tentang", label: "Tentang" },
+  { href: "#layanan", label: "Layanan" },
   { href: "#keunggulan", label: "Keunggulan" },
   { href: "#proses", label: "Proses" },
   { href: "#fasilitas", label: "Fasilitas" },
