@@ -41,6 +41,32 @@ export const metadata: Metadata = {
   },
 };
 
+const LOCAL_BUSINESS_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  additionalType: "Commercial Laundry",
+  name: "NEXA CLEAN",
+  url: "https://nexaclean.biz.id",
+  logo: "https://nexaclean.biz.id/images/nexa-clean-logo.png",
+  image: "https://nexaclean.biz.id/images/workshop-hero.jpg",
+  description:
+    "Mitra commercial laundry untuk laundry hotel, laundry F&B restoran, linen kamar, dan seragam staf di Gresik & Jawa Timur.",
+  hasMap:
+    "https://www.google.com/maps/place/NEXA+CLEAN/@-7.1610745,112.6020849,21z/data=!4m6!3m5!1s0x2e77ff0010e85513:0x2b66306d787c881e!8m2!3d-7.1610966!4d112.6021164!16s%2Fg%2F11zyn3jp34",
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: -7.1610966,
+    longitude: 112.6021164,
+  },
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Kebomas, Gresik",
+    addressRegion: "Jawa Timur",
+    addressCountry: "ID",
+  },
+  areaServed: ["Gresik", "Jawa Timur"],
+};
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
@@ -48,6 +74,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${plusJakarta.variable} ${outfit.variable} h-full scroll-smooth antialiased`}
     >
       <body className="min-h-full flex flex-col bg-[#F8F7F4] text-slate-900">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(LOCAL_BUSINESS_SCHEMA),
+          }}
+        />
         {children}
       </body>
     </html>

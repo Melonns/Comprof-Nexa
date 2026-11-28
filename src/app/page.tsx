@@ -495,6 +495,14 @@ export default function Home() {
                     <p className="mt-0.5 text-slate-600">
                       Kebomas, Gresik, Jawa Timur
                     </p>
+                    <a
+                      href="https://www.google.com/maps/place/NEXA+CLEAN/@-7.1610745,112.6020849,21z/data=!4m6!3m5!1s0x2e77ff0010e85513:0x2b66306d787c881e!8m2!3d-7.1610966!4d112.6021164!16s%2Fg%2F11zyn3jp34"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-1 inline-block text-sm font-medium text-[#0099D6] hover:underline"
+                    >
+                      Lihat di Google Maps
+                    </a>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
@@ -559,6 +567,9 @@ export default function Home() {
               </a>
               <a href="#standar" className="hover:text-white">
                 Standar
+              </a>
+              <a href="/laundry-hotel" className="hover:text-white">
+                Laundry Hotel
               </a>
             </div>
           </div>
