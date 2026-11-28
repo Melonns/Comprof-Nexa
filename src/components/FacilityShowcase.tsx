@@ -56,8 +56,8 @@ const FACILITIES = [
     id: "transport",
     title: "Armada Blind Van",
     tag: "Hygienic Logistics",
-    image: "/images/real-workshop.jpg",
-    alt: "Operasional logistik bersih dan workshop Nexa Clean",
+    image: "/images/real-van.jpg",
+    alt: "Armada blind van tertutup Nexa Clean untuk pengiriman linen higienis",
     points: [
       "Pemisahan ketat dirty dan clean linen mencegah kontaminasi silang.",
       "Armada blind van tertutup melindungi linen dari debu dan hujan.",
