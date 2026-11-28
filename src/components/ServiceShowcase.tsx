@@ -117,7 +117,7 @@ export default function ServiceShowcase() {
           <div className="mt-8">
             <a
               href="#kontak"
-              className="inline-flex items-center justify-center rounded-sm bg-[#0B1F3F] px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-[#132E5C]"
+              className="inline-flex w-full items-center justify-center rounded-sm bg-[#0B1F3F] px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-[#132E5C] sm:w-auto"
             >
               Hubungi untuk Kerja Sama
             </a>

@@ -48,10 +48,10 @@ export default function Navbar() {
             alt="Logo NEXA CLEAN"
             width={64}
             height={64}
-            className="h-12 w-auto object-contain sm:h-14"
+            className="h-10 w-auto object-contain sm:h-14"
           />
           <div>
-            <span className="block font-serif text-xl font-extrabold tracking-tight leading-none sm:text-2xl">
+            <span className="block font-serif text-lg font-extrabold tracking-tight leading-none sm:text-2xl">
               NEXA CLEAN
             </span>
             <span
@@ -100,7 +100,7 @@ export default function Navbar() {
             aria-label={mobileOpen ? "Tutup menu" : "Buka menu"}
             aria-expanded={mobileOpen}
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-sm border border-current/20 lg:hidden"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-sm border border-current/20 lg:hidden"
           >
             {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>

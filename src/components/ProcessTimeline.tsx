@@ -154,7 +154,7 @@ export default function ProcessTimeline() {
             <p className="text-sm font-semibold uppercase tracking-widest text-[#0099D6]">
               {current.phaseTitle} — Step {current.code} dari 09
             </p>
-            <h3 className="mt-2 font-serif text-3xl font-bold text-[#0B1F3F] sm:text-4xl">
+            <h3 className="mt-2 font-serif text-2xl font-bold text-[#0B1F3F] sm:text-4xl">
               {current.name}
             </h3>
             <p className="mt-3 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
@@ -168,7 +168,7 @@ export default function ProcessTimeline() {
               aria-label="Langkah sebelumnya"
               disabled={activeStep === 1}
               onClick={() => setActiveStep((s) => Math.max(1, s - 1))}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-sm border border-[#E5E1D8] text-[#0B1F3F] transition hover:border-[#0B1F3F] disabled:opacity-35"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-sm border border-[#E5E1D8] text-[#0B1F3F] transition hover:border-[#0B1F3F] disabled:opacity-35"
             >
               <ChevronLeft className="h-4 w-4" />
             </button>
@@ -177,7 +177,7 @@ export default function ProcessTimeline() {
               aria-label="Langkah berikutnya"
               disabled={activeStep === 9}
               onClick={() => setActiveStep((s) => Math.min(9, s + 1))}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-sm border border-[#E5E1D8] text-[#0B1F3F] transition hover:border-[#0B1F3F] disabled:opacity-35"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-sm border border-[#E5E1D8] text-[#0B1F3F] transition hover:border-[#0B1F3F] disabled:opacity-35"
             >
               <ChevronRight className="h-4 w-4" />
             </button>

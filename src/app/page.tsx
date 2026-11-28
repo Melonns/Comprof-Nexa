@@ -100,7 +100,7 @@ export default function Home() {
 
       <main className="flex-1">
         {/* Full-Bleed Editorial Hero */}
-        <section className="relative flex min-h-screen flex-col justify-between overflow-hidden bg-[#0B1F3F] pt-24 text-white">
+        <section className="relative flex min-h-[100svh] flex-col justify-between overflow-hidden bg-[#0B1F3F] pt-24 text-white">
           <Image
             src="/images/workshop-clean.jpg"
             alt="Fasilitas workshop commercial laundry Nexa Clean"
@@ -116,20 +116,20 @@ export default function Home() {
               <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#00A8E8]">
                 NEXA CLEAN • Professional Commercial Laundry
               </p>
-              <h1 className="mt-5 font-serif text-5xl font-extrabold leading-[1.06] tracking-tight text-white sm:text-6xl lg:text-[4.25rem]">
+              <h1 className="mt-4 font-serif text-[2.25rem] font-extrabold leading-[1.1] tracking-tight text-white sm:mt-5 sm:text-6xl lg:text-[4.25rem] lg:leading-[1.06]">
                 Standar Kebersihan di Atas Ekspektasi.
               </h1>
-              <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-200 sm:text-xl">
+              <p className="mt-5 max-w-xl text-base leading-relaxed text-slate-200 sm:mt-6 sm:text-xl">
                 Clean Beyond Standards. Mitra commercial laundry terpercaya
-                untuk industri perhotelan, kesehatan, dan kuliner di Gresik &
+                untuk industri perhotelan, kesehatan, dan kuliner di Gresik &amp;
                 Jawa Timur—menggabungkan mesin industri, SOP higienis, dan
                 ketepatan waktu.
               </p>
 
-              <div className="mt-9 flex flex-wrap items-center gap-4">
+              <div className="mt-8 flex flex-col gap-3 sm:mt-9 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
                 <a
                   href="#kontak"
-                  className="inline-flex items-center justify-center rounded-sm bg-[#0099D6] px-7 py-3.5 text-sm font-semibold text-white transition hover:bg-[#0082B8]"
+                  className="inline-flex w-full items-center justify-center rounded-sm bg-[#0099D6] px-7 py-3.5 text-sm font-semibold text-white transition hover:bg-[#0082B8] sm:w-auto"
                 >
                   Jadwalkan Konsultasi B2B
                 </a>
@@ -137,7 +137,7 @@ export default function Home() {
                   href={WHATSAPP_URL}
                   target="_blank"
                   rel="nofollow noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-sm border border-white/30 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-white/15"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-sm border border-white/30 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-white/15 sm:w-auto"
                 >
                   <MessageCircle className="h-4 w-4 text-[#00A8E8]" />
                   <span>WhatsApp Langsung</span>

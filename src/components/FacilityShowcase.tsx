@@ -81,7 +81,7 @@ export default function FacilityShowcase() {
               key={item.id}
               type="button"
               onClick={() => setSelectedId(item.id)}
-              className={`flex w-full items-center justify-between rounded-sm border px-5 py-4 text-left transition ${
+              className={`flex w-full flex-col items-start gap-1 rounded-sm border px-5 py-4 text-left transition sm:flex-row sm:items-center sm:justify-between ${
                 isSelected
                   ? "border-[#00A8E8] bg-white/10 text-white"
                   : "border-white/10 bg-white/[0.02] text-slate-300 hover:border-white/30 hover:text-white"
