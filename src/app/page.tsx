@@ -1,6 +1,5 @@
 import Image from "next/image";
 import {
-  Building2,
   Check,
   MapPin,
   MessageCircle,
@@ -142,26 +141,6 @@ export default function Home() {
                   <MessageCircle className="h-4 w-4 text-[#00A8E8]" />
                   <span>WhatsApp Langsung</span>
                 </a>
-              </div>
-            </div>
-          </div>
-
-          {/* Partner Hotels Architectural Strip */}
-          <div className="relative border-t border-white/15 bg-[#0B1F3F]/80 backdrop-blur-xs">
-            <div className="mx-auto flex max-w-7xl flex-col gap-4 px-5 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-8">
-              <span className="text-xs font-semibold uppercase tracking-widest text-slate-300">
-                Dipercaya oleh Mitra Perhotelan
-              </span>
-              <div className="flex flex-wrap items-center gap-x-8 gap-y-2">
-                {PARTNERS.map((partner) => (
-                  <div
-                    key={partner.name}
-                    className="flex items-center gap-2 text-sm font-medium text-white"
-                  >
-                    <Building2 className="h-4 w-4 text-[#00A8E8]" />
-                    <span>{partner.name}</span>
-                  </div>
-                ))}
               </div>
             </div>
           </div>
