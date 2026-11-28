@@ -136,7 +136,7 @@ export default function Home() {
                 <a
                   href={WHATSAPP_URL}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="nofollow noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-sm border border-white/30 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-white/15"
                 >
                   <MessageCircle className="h-4 w-4 text-[#00A8E8]" />
@@ -527,7 +527,7 @@ export default function Home() {
                     <a
                       href={WHATSAPP_URL}
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="nofollow noopener noreferrer"
                       className="mt-0.5 inline-block font-medium text-[#0099D6] hover:underline"
                     >
                       Chat via WhatsApp

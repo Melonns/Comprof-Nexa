@@ -15,9 +15,30 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "NEXA CLEAN — Professional Commercial Laundry Solutions",
+  title: "NEXA CLEAN — Jasa Laundry Hotel & Commercial Laundry Profesional",
   description:
-    "Mitra commercial laundry terpercaya untuk industri perhotelan, kesehatan, dan kuliner di Gresik & Jawa Timur. Clean Beyond Standards.",
+    "Mitra commercial laundry terpercaya untuk laundry hotel, laundry F&B restoran, linen kamar, dan seragam staf di Gresik & Jawa Timur. Clean Beyond Standards.",
+  keywords: [
+    "laundry hotel",
+    "laundry hotel gresik",
+    "laundry f&b",
+    "commercial laundry",
+    "laundry linen hotel",
+    "laundry restoran",
+    "laundry komersial jawa timur",
+    "nexa clean",
+  ],
+  robots: {
+    index: true,
+    follow: true,
+  },
+  openGraph: {
+    title: "NEXA CLEAN — Jasa Laundry Hotel & Commercial Laundry Profesional",
+    description:
+      "Mitra commercial laundry terpercaya untuk industri perhotelan, F&B restoran, dan sektor komersial di Gresik & Jawa Timur.",
+    locale: "id_ID",
+    type: "website",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
