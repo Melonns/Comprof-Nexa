@@ -102,7 +102,7 @@ export default function Home() {
         {/* Full-Bleed Editorial Hero */}
         <section className="relative flex min-h-[88vh] flex-col justify-between overflow-hidden bg-[#0B1F3F] pt-24 text-white">
           <Image
-            src="/images/real-workshop.jpg"
+            src="/images/workshop-clean.jpg"
             alt="Fasilitas workshop commercial laundry Nexa Clean"
             fill
             priority
@@ -548,13 +548,22 @@ export default function Home() {
       <footer className="bg-[#0B1F3F] py-12 text-white">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="flex flex-col justify-between gap-6 border-b border-white/15 pb-8 sm:flex-row sm:items-end">
-            <div>
-              <span className="font-serif text-3xl font-bold tracking-wide">
-                NEXA CLEAN
-              </span>
-              <p className="mt-1 text-xs uppercase tracking-[0.2em] text-[#00A8E8]">
-                Clean Beyond Standards
-              </p>
+            <div className="flex items-center gap-3.5">
+              <Image
+                src="/images/nexa-clean-logo.jpg"
+                alt="Logo NEXA CLEAN"
+                width={44}
+                height={44}
+                className="h-11 w-11 rounded-sm bg-white object-contain p-0.5"
+              />
+              <div>
+                <span className="font-serif text-3xl font-bold tracking-wide">
+                  NEXA CLEAN
+                </span>
+                <p className="mt-1 text-xs uppercase tracking-[0.2em] text-[#00A8E8]">
+                  Clean Beyond Standards
+                </p>
+              </div>
             </div>
             <div className="flex flex-wrap gap-6 text-sm text-slate-300">
               <a href="#tentang" className="hover:text-white">

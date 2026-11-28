@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import { Menu, X } from "lucide-react";
 
 const NAV_LINKS = [
@@ -42,15 +43,13 @@ export default function Navbar() {
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8">
         <a href="#" className="flex items-center gap-3">
-          <span
-            className={`flex h-9 w-9 items-center justify-center rounded-sm border text-xs font-bold tracking-widest transition-colors ${
-              scrolled || mobileOpen
-                ? "border-[#0B1F3F] bg-[#0B1F3F] text-white"
-                : "border-white/40 bg-white/10 text-white"
-            }`}
-          >
-            NC
-          </span>
+          <Image
+            src="/images/nexa-clean-logo.jpg"
+            alt="Logo NEXA CLEAN"
+            width={40}
+            height={40}
+            className="h-10 w-10 rounded-sm bg-white object-contain p-0.5"
+          />
           <div>
             <span className="block font-serif text-xl font-extrabold tracking-tight leading-none sm:text-2xl">
               NEXA CLEAN

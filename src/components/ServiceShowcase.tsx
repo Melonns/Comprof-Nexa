@@ -10,7 +10,7 @@ const SERVICE_CATEGORIES = [
     label: "Linen Kamar Hotel",
     title: "Linen Kamar & Handuk Standar Hospitality",
     desc: "Penanganan volume tinggi untuk linen kamar tidur dan kamar mandi hotel dengan fokus pada kebersihan higienis, kelembutan serat kain, dan pelipatan presisi.",
-    image: "/images/real-workshop.jpg",
+    image: "/images/workshop-clean.jpg",
     alt: "Fasilitas workshop laundry komersial Nexa Clean",
     items: [
       "Bed Sheet, Duvet Cover & Pillowcase",
