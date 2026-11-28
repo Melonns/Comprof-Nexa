@@ -16,9 +16,21 @@ const WHATSAPP_URL =
   "https://wa.me/6281335279080?text=Halo%20Nexa%20Clean%2C%20saya%20ingin%20konsultasi%20layanan%20commercial%20laundry%20untuk%20hotel%2Fbisnis%20kami.";
 
 const PARTNERS = [
-  "Hotel Santika Gresik",
-  "KHAS Hotel Gresik",
-  "Grab Hotel Gresik",
+  {
+    name: "Hotel Santika Gresik",
+    location: "Gresik, Jawa Timur",
+    image: "/images/partner-santika.png",
+  },
+  {
+    name: "KHAS Hotel Gresik",
+    location: "Gresik, Jawa Timur",
+    image: "/images/partner-khas.png",
+  },
+  {
+    name: "Grab Hotel Gresik",
+    location: "Gresik, Jawa Timur",
+    image: "/images/partner-grab.png",
+  },
 ];
 
 const ADVANTAGES = [
@@ -142,11 +154,11 @@ export default function Home() {
               <div className="flex flex-wrap items-center gap-x-8 gap-y-2">
                 {PARTNERS.map((partner) => (
                   <div
-                    key={partner}
+                    key={partner.name}
                     className="flex items-center gap-2 text-sm font-medium text-white"
                   >
                     <Building2 className="h-4 w-4 text-[#00A8E8]" />
-                    <span>{partner}</span>
+                    <span>{partner.name}</span>
                   </div>
                 ))}
               </div>
@@ -154,84 +166,126 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Tentang Kami & Visi Misi */}
+        {/* Mitra Perhotelan — Visual Gallery */}
+        <section className="border-b border-[#E5E1D8] bg-white py-16 sm:py-20">
+          <div className="mx-auto max-w-6xl px-5 sm:px-8">
+            <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0099D6]">
+                  Mitra Perhotelan
+                </p>
+                <h2 className="mt-2 font-serif text-3xl font-bold tracking-tight text-[#0B1F3F] sm:text-4xl">
+                  Dipercaya Operasional Housekeeping Hotel
+                </h2>
+              </div>
+              <p className="max-w-md text-sm text-slate-600">
+                Mendukung kebutuhan linen kamar, F&amp;B, hingga guest laundry
+                dengan standar kebersihan dan ketepatan waktu yang konsisten.
+              </p>
+            </div>
+
+            <div className="mt-10 grid gap-6 md:grid-cols-3">
+              {PARTNERS.map((partner) => (
+                <div
+                  key={partner.name}
+                  className="group overflow-hidden rounded-sm border border-[#E5E1D8] bg-[#F8F7F4]"
+                >
+                  <div className="relative aspect-[3/2] w-full overflow-hidden bg-slate-200">
+                    <Image
+                      src={partner.image}
+                      alt={`${partner.name} — Mitra Nexa Clean`}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 33vw"
+                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                  </div>
+                  <div className="p-5">
+                    <h3 className="font-serif text-xl font-bold text-[#0B1F3F]">
+                      {partner.name}
+                    </h3>
+                    <p className="mt-1 text-xs font-medium uppercase tracking-wider text-slate-500">
+                      {partner.location}
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Tentang Kami — Modern B2B Positioning */}
         <section id="tentang" className="bg-[#F8F7F4] py-20 sm:py-28">
-          <div className="mx-auto grid max-w-6xl gap-14 px-5 sm:px-8 lg:grid-cols-12 lg:items-start">
+          <div className="mx-auto grid max-w-6xl gap-14 px-5 sm:px-8 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-7">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0099D6]">
-                Tentang Perusahaan
+                Tentang Nexa Clean
               </p>
               <h2 className="mt-3 font-serif text-4xl font-bold tracking-tight text-[#0B1F3F] sm:text-5xl">
-                Mitra Operasional, Bukan Sekadar Penyedia Jasa.
+                Standar Higienis untuk Kenyamanan Tamu Anda.
               </h2>
               <p className="mt-6 text-base leading-relaxed text-slate-600">
+                Dalam industri perhotelan, kualitas linen dan handuk adalah
+                detail pertama yang dirasakan tamu saat memasuki kamar.{" "}
                 <strong className="font-semibold text-[#0B1F3F]">
                   NEXA CLEAN
                 </strong>{" "}
-                merupakan identitas baru yang merepresentasikan transformasi
-                menuju perusahaan{" "}
-                <strong className="font-semibold text-[#0B1F3F]">
-                  Professional Commercial Laundry
-                </strong>
-                . Kami hadir untuk memenuhi kebutuhan layanan laundry modern
-                bagi industri hospitality, kesehatan, kuliner, dan sektor
-                komersial lainnya.
+                hadir sebagai mitra commercial laundry khusus B2B yang menjaga
+                kebersihan, kelembutan serat kain, dan ketepatan waktu
+                pengiriman agar tim housekeeping Anda dapat bekerja tanpa
+                hambatan.
               </p>
               <p className="mt-4 text-base leading-relaxed text-slate-600">
-                Melalui penerapan sistem operasional yang terstruktur, teknologi
-                laundry komersial, dan sumber daya manusia yang kompeten, Nexa
-                Clean berkomitmen memberikan hasil laundry yang higienis,
-                berkualitas, dan tepat waktu.
+                Berbasis di Gresik, Jawa Timur, kami mengoperasikan fasilitas
+                terpisah untuk <em>dirty linen</em> dan <em>clean linen</em>{" "}
+                dengan mesin industri berkapasitas besar serta sistem kontrol
+                kualitas berlapis.
               </p>
 
-              {/* Visi Pull-Quote */}
-              <blockquote className="mt-9 border-l-2 border-[#0099D6] pl-6">
-                <p className="text-xs font-semibold uppercase tracking-widest text-slate-500">
-                  Visi Perusahaan
-                </p>
-                <p className="mt-2 font-serif text-2xl font-semibold leading-snug text-[#0B1F3F]">
-                  &ldquo;Menjadi perusahaan commercial laundry tepercaya yang
-                  menghadirkan standar pelayanan profesional bagi industri
-                  hospitality dan pelanggan komersial di Indonesia.&rdquo;
-                </p>
-              </blockquote>
+              <div className="mt-10 grid gap-6 border-t border-[#E5E1D8] pt-8 sm:grid-cols-2">
+                <div>
+                  <h3 className="text-sm font-bold uppercase tracking-wider text-[#0B1F3F]">
+                    Fokus Layanan B2B
+                  </h3>
+                  <ul className="mt-3 space-y-2.5 text-sm text-slate-600">
+                    <li className="flex items-start gap-2.5">
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#0099D6]" />
+                      <span>Linen kamar hotel (sheet, duvet, pillowcase)</span>
+                    </li>
+                    <li className="flex items-start gap-2.5">
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#0099D6]" />
+                      <span>Bath towel, hand towel &amp; pool towel</span>
+                    </li>
+                    <li className="flex items-start gap-2.5">
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#0099D6]" />
+                      <span>F&amp;B tablecloth, napkin &amp; seragam staf</span>
+                    </li>
+                  </ul>
+                </div>
 
-              {/* Misi */}
-              <div className="mt-10 border-t border-[#E5E1D8] pt-8">
-                <h3 className="text-xs font-semibold uppercase tracking-widest text-[#0B1F3F]">
-                  Misi Kami
-                </h3>
-                <ul className="mt-4 grid gap-3 text-sm leading-relaxed text-slate-600 sm:grid-cols-2">
-                  <li className="flex items-start gap-2.5">
-                    <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#0099D6]" />
-                    <span>
-                      Layanan laundry higienis, berkualitas, dan konsisten.
-                    </span>
-                  </li>
-                  <li className="flex items-start gap-2.5">
-                    <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#0099D6]" />
-                    <span>
-                      Ketepatan waktu dalam setiap proses pelayanan.
-                    </span>
-                  </li>
-                  <li className="flex items-start gap-2.5">
-                    <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#0099D6]" />
-                    <span>
-                      Pemanfaatan teknologi modern untuk efisiensi & kualitas.
-                    </span>
-                  </li>
-                  <li className="flex items-start gap-2.5">
-                    <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#0099D6]" />
-                    <span>
-                      Pengembangan SDM profesional, kompeten, dan berintegritas.
-                    </span>
-                  </li>
-                </ul>
+                <div>
+                  <h3 className="text-sm font-bold uppercase tracking-wider text-[#0B1F3F]">
+                    Komitmen Operasional
+                  </h3>
+                  <ul className="mt-3 space-y-2.5 text-sm text-slate-600">
+                    <li className="flex items-start gap-2.5">
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#0099D6]" />
+                      <span>Pemisahan ketat area kotor &amp; bersih</span>
+                    </li>
+                    <li className="flex items-start gap-2.5">
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#0099D6]" />
+                      <span>Armada blind van tertutup anti debu &amp; hujan</span>
+                    </li>
+                    <li className="flex items-start gap-2.5">
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#0099D6]" />
+                      <span>Jadwal pick-up &amp; delivery tepat waktu</span>
+                    </li>
+                  </ul>
+                </div>
               </div>
             </div>
 
-            {/* Right Column: Studio Photo + Company Ledger */}
-            <div className="space-y-6 lg:col-span-5">
+            {/* Right Column: Studio Photo */}
+            <div className="lg:col-span-5">
               <div className="relative aspect-[4/5] w-full overflow-hidden rounded-sm border border-[#E5E1D8] bg-white">
                 <Image
                   src="/images/towel-detail.png"
@@ -240,37 +294,6 @@ export default function Home() {
                   sizes="(max-width: 1024px) 100vw, 40vw"
                   className="object-cover"
                 />
-              </div>
-
-              <div className="rounded-sm border border-[#E5E1D8] bg-white p-6">
-                <h3 className="text-xs font-semibold uppercase tracking-widest text-[#0B1F3F]">
-                  Profil Usaha
-                </h3>
-                <dl className="mt-4 space-y-3 text-sm">
-                  <div className="flex justify-between gap-4 border-b border-[#E5E1D8] pb-2.5">
-                    <dt className="text-slate-500">Nama Usaha</dt>
-                    <dd className="font-semibold text-[#0B1F3F]">Nexa Clean</dd>
-                  </div>
-                  <div className="flex justify-between gap-4 border-b border-[#E5E1D8] pb-2.5">
-                    <dt className="text-slate-500">Penanggung Jawab</dt>
-                    <dd className="font-semibold text-[#0B1F3F]">
-                      Hj. Supiyani
-                    </dd>
-                  </div>
-                  <div className="flex justify-between gap-4 border-b border-[#E5E1D8] pb-2.5">
-                    <dt className="text-slate-500">Bidang</dt>
-                    <dd className="font-semibold text-[#0B1F3F]">
-                      Commercial Laundry
-                    </dd>
-                  </div>
-                  <div className="pt-1">
-                    <dt className="text-slate-500">Alamat Workshop</dt>
-                    <dd className="mt-1 font-medium text-slate-700">
-                      Jl. Alam Bukit Raya E11, Dahanrejo, Kec. Kebomas,
-                      Kabupaten Gresik, Jawa Timur 61124
-                    </dd>
-                  </div>
-                </dl>
               </div>
             </div>
           </div>
