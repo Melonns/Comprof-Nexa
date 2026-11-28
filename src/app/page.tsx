@@ -100,7 +100,7 @@ export default function Home() {
 
       <main className="flex-1">
         {/* Full-Bleed Editorial Hero */}
-        <section className="relative flex min-h-[88vh] flex-col justify-between overflow-hidden bg-[#0B1F3F] pt-24 text-white">
+        <section className="relative flex min-h-screen flex-col justify-between overflow-hidden bg-[#0B1F3F] pt-24 text-white">
           <Image
             src="/images/workshop-clean.jpg"
             alt="Fasilitas workshop commercial laundry Nexa Clean"
