@@ -512,11 +512,10 @@ export default function Home() {
                   <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#0B1F3F]" />
                   <div>
                     <p className="font-semibold text-[#0B1F3F]">
-                      Alamat Workshop
+                      Area Operasional
                     </p>
                     <p className="mt-0.5 text-slate-600">
-                      Jl. Alam Bukit Raya E11, Dahanrejo, Kec. Kebomas,
-                      Kabupaten Gresik, Jawa Timur, 61124
+                      Kebomas, Gresik, Jawa Timur
                     </p>
                   </div>
                 </div>
@@ -524,7 +523,7 @@ export default function Home() {
                   <Phone className="mt-0.5 h-5 w-5 shrink-0 text-[#0B1F3F]" />
                   <div>
                     <p className="font-semibold text-[#0B1F3F]">
-                      Telepon / WhatsApp
+                      WhatsApp Business
                     </p>
                     <a
                       href={WHATSAPP_URL}
@@ -532,7 +531,7 @@ export default function Home() {
                       rel="noopener noreferrer"
                       className="mt-0.5 inline-block font-medium text-[#0099D6] hover:underline"
                     >
-                      0813-3527-9080
+                      Chat via WhatsApp
                     </a>
                   </div>
                 </div>
