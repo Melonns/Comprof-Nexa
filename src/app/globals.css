@@ -17,7 +17,8 @@
   --color-cyan: var(--cyan);
   --color-stone-line: var(--stone-line);
   --font-sans: var(--font-sans);
-  --font-serif: var(--font-serif);
+  --font-serif: var(--font-display);
+  --font-display: var(--font-display);
 }
 
 body {

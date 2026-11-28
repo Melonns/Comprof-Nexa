@@ -51,11 +51,11 @@ export default function Navbar() {
             NC
           </span>
           <div>
-            <span className="block font-serif text-xl font-bold tracking-wide leading-none">
+            <span className="block font-serif text-xl font-extrabold tracking-tight leading-none sm:text-2xl">
               NEXA CLEAN
             </span>
             <span
-              className={`block text-[10px] font-medium uppercase tracking-[0.18em] ${
+              className={`block text-[11px] font-semibold uppercase tracking-[0.16em] ${
                 scrolled || mobileOpen ? "text-[#0099D6]" : "text-[#00A8E8]"
               }`}
             >
@@ -66,7 +66,7 @@ export default function Navbar() {
 
         <nav
           aria-label="Navigasi Utama"
-          className="hidden items-center gap-8 text-sm font-medium lg:flex"
+          className="hidden items-center gap-8 text-[15px] font-medium lg:flex"
         >
           {NAV_LINKS.map((link) => (
             <a
@@ -86,7 +86,7 @@ export default function Navbar() {
         <div className="flex items-center gap-3">
           <a
             href="#kontak"
-            className={`hidden rounded-sm px-5 py-2.5 text-xs font-semibold uppercase tracking-wider transition sm:inline-flex ${
+            className={`hidden rounded-sm px-5 py-2.5 text-sm font-semibold transition sm:inline-flex ${
               scrolled
                 ? "bg-[#0B1F3F] text-white hover:bg-[#132E5C]"
                 : "bg-white text-[#0B1F3F] hover:bg-[#F8F7F4]"

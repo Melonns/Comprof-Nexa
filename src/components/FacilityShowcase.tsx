@@ -87,10 +87,10 @@ export default function FacilityShowcase() {
                   : "border-white/10 bg-white/[0.02] text-slate-300 hover:border-white/30 hover:text-white"
               }`}
             >
-              <span className="font-serif text-xl font-semibold">
+              <span className="font-serif text-xl font-bold">
                 {item.title}
               </span>
-              <span className="text-xs font-medium uppercase tracking-wider text-[#00A8E8]">
+              <span className="text-xs font-semibold uppercase tracking-wider text-[#00A8E8]">
                 {item.tag}
               </span>
             </button>
@@ -114,10 +114,10 @@ export default function FacilityShowcase() {
           <p className="text-xs font-semibold uppercase tracking-widest text-[#00A8E8]">
             {active.tag}
           </p>
-          <h3 className="mt-1 font-serif text-2xl font-bold text-white">
+          <h3 className="mt-1 font-serif text-2xl font-bold text-white sm:text-3xl">
             {active.title}
           </h3>
-          <ul className="mt-4 space-y-2.5 text-sm text-slate-200">
+          <ul className="mt-4 space-y-2.5 text-base text-slate-200">
             {active.points.map((point) => (
               <li key={point} className="flex items-start gap-2.5">
                 <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#00A8E8]" />

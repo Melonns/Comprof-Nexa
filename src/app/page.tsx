@@ -112,13 +112,13 @@ export default function Home() {
 
           <div className="relative mx-auto flex w-full max-w-6xl flex-1 flex-col justify-center px-5 py-16 sm:px-8">
             <div className="max-w-2xl">
-              <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#00A8E8]">
+              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#00A8E8]">
                 NEXA CLEAN • Professional Commercial Laundry
               </p>
-              <h1 className="mt-5 font-serif text-5xl font-bold leading-[1.05] tracking-tight text-white sm:text-6xl lg:text-7xl">
+              <h1 className="mt-5 font-serif text-5xl font-extrabold leading-[1.06] tracking-tight text-white sm:text-6xl lg:text-[4.25rem]">
                 Standar Kebersihan di Atas Ekspektasi.
               </h1>
-              <p className="mt-6 max-w-xl text-base leading-relaxed text-slate-200 sm:text-lg">
+              <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-200 sm:text-xl">
                 Clean Beyond Standards. Mitra commercial laundry terpercaya
                 untuk industri perhotelan, kesehatan, dan kuliner di Gresik &
                 Jawa Timur—menggabungkan mesin industri, SOP higienis, dan
@@ -171,14 +171,14 @@ export default function Home() {
           <div className="mx-auto max-w-6xl px-5 sm:px-8">
             <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
               <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0099D6]">
+                <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[#0099D6]">
                   Mitra Perhotelan
                 </p>
-                <h2 className="mt-2 font-serif text-3xl font-bold tracking-tight text-[#0B1F3F] sm:text-4xl">
+                <h2 className="mt-2 font-serif text-3xl font-bold tracking-tight text-[#0B1F3F] sm:text-4xl lg:text-5xl">
                   Dipercaya Operasional Housekeeping Hotel
                 </h2>
               </div>
-              <p className="max-w-md text-sm text-slate-600">
+              <p className="max-w-md text-base text-slate-600">
                 Mendukung kebutuhan linen kamar, F&amp;B, hingga guest laundry
                 dengan standar kebersihan dan ketepatan waktu yang konsisten.
               </p>
@@ -217,13 +217,13 @@ export default function Home() {
         <section id="tentang" className="bg-[#F8F7F4] py-20 sm:py-28">
           <div className="mx-auto grid max-w-6xl gap-14 px-5 sm:px-8 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-7">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0099D6]">
+              <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[#0099D6]">
                 Tentang Nexa Clean
               </p>
               <h2 className="mt-3 font-serif text-4xl font-bold tracking-tight text-[#0B1F3F] sm:text-5xl">
                 Standar Higienis untuk Kenyamanan Tamu Anda.
               </h2>
-              <p className="mt-6 text-base leading-relaxed text-slate-600">
+              <p className="mt-6 text-base leading-relaxed text-slate-600 sm:text-[17px]">
                 Dalam industri perhotelan, kualitas linen dan handuk adalah
                 detail pertama yang dirasakan tamu saat memasuki kamar.{" "}
                 <strong className="font-semibold text-[#0B1F3F]">
@@ -321,22 +321,22 @@ export default function Home() {
 
             <div className="divide-y divide-[#E5E1D8] border-y border-[#E5E1D8] lg:col-span-8">
               {ADVANTAGES.map((item) => (
-                <div
-                  key={item.num}
-                  className="flex flex-col gap-3 py-6 sm:flex-row sm:items-start sm:gap-8"
-                >
-                  <span className="font-serif text-2xl font-bold text-[#0099D6]">
-                    {item.num}
-                  </span>
-                  <div>
-                    <h3 className="text-lg font-bold text-[#0B1F3F]">
-                      {item.title}
-                    </h3>
-                    <p className="mt-1.5 text-sm leading-relaxed text-slate-600">
-                      {item.desc}
-                    </p>
+                  <div
+                    key={item.num}
+                    className="flex flex-col gap-3 py-7 sm:flex-row sm:items-start sm:gap-8"
+                  >
+                    <span className="font-serif text-3xl font-bold text-[#0099D6]">
+                      {item.num}
+                    </span>
+                    <div>
+                      <h3 className="text-xl font-bold text-[#0B1F3F]">
+                        {item.title}
+                      </h3>
+                      <p className="mt-1.5 text-base leading-relaxed text-slate-600">
+                        {item.desc}
+                      </p>
+                    </div>
                   </div>
-                </div>
               ))}
             </div>
           </div>
@@ -447,16 +447,16 @@ export default function Home() {
                   </p>
                 </div>
 
-                <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:col-span-7">
-                  {QC_CHECKS.map((check) => (
-                    <div
-                      key={check}
-                      className="rounded-sm border border-[#E5E1D8] bg-white px-4 py-3 text-xs font-semibold text-[#0B1F3F]"
-                    >
-                      ✓ {check}
-                    </div>
-                  ))}
-                </div>
+                  <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:col-span-7">
+                    {QC_CHECKS.map((check) => (
+                      <div
+                        key={check}
+                        className="rounded-sm border border-[#E5E1D8] bg-white px-4 py-3 text-sm font-semibold text-[#0B1F3F]"
+                      >
+                        ✓ {check}
+                      </div>
+                    ))}
+                  </div>
               </div>
             </div>
           </div>

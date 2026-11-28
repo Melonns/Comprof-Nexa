@@ -113,7 +113,7 @@ export default function ProcessTimeline() {
               >
                 {phase.label}
               </span>
-              <span className="mt-1 block font-serif text-xl font-semibold">
+              <span className="mt-1 block font-serif text-xl font-bold">
                 {phase.title}
               </span>
             </button>
@@ -136,10 +136,10 @@ export default function ProcessTimeline() {
                   : "border-[#E5E1D8] bg-white/70 text-slate-600 hover:border-[#0B1F3F]/40 hover:bg-white"
               }`}
             >
-              <span className="block text-xs font-bold text-[#0099D6]">
+              <span className="block text-xs font-bold text-[#0099D6] sm:text-sm">
                 {item.code}
               </span>
-              <span className="mt-1 block truncate text-[11px] font-medium">
+              <span className="mt-1 block truncate text-xs font-semibold sm:text-sm">
                 {item.name}
               </span>
             </button>
@@ -151,13 +151,13 @@ export default function ProcessTimeline() {
       <div className="mt-6 rounded-sm border border-[#E5E1D8] bg-white p-6 sm:p-10">
         <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-center">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-widest text-[#0099D6]">
+            <p className="text-sm font-semibold uppercase tracking-widest text-[#0099D6]">
               {current.phaseTitle} — Step {current.code} dari 09
             </p>
-            <h3 className="mt-2 font-serif text-3xl font-bold text-[#0B1F3F]">
+            <h3 className="mt-2 font-serif text-3xl font-bold text-[#0B1F3F] sm:text-4xl">
               {current.name}
             </h3>
-            <p className="mt-3 max-w-2xl text-base leading-relaxed text-slate-600">
+            <p className="mt-3 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
               {current.desc}
             </p>
           </div>

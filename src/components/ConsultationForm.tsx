@@ -69,10 +69,10 @@ export default function ConsultationForm() {
       noValidate
       className="rounded-sm border border-[#E5E1D8] bg-white p-6 sm:p-8"
     >
-      <h3 className="font-serif text-2xl font-bold text-[#0B1F3F]">
+      <h3 className="font-serif text-2xl font-bold text-[#0B1F3F] sm:text-3xl">
         Jadwalkan Konsultasi B2B
       </h3>
-      <p className="mt-1 text-sm text-slate-600">
+      <p className="mt-1.5 text-base text-slate-600">
         Isi detail singkat di bawah untuk terhubung langsung via WhatsApp.
       </p>
 
